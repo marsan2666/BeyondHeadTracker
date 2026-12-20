@@ -6,16 +6,13 @@ reads headset rotation over USB and sends yaw, pitch and roll to opentrack on th
 
 **Windows 11 · Public beta · English and Japanese UI · MIT**
 
-## Downloads
+## Download
 
-Open **Releases** on this repository and expand **Assets** under **v0.9 beta**.
+Open **Releases** and expand **Assets** under **v0.9 beta**.
+Download **`BeyondHeadTracker_v0.9_beta_Portable.zip`** for Windows 11.
+The ZIP includes the app, English instructions and MIT license.
 
-| File | Contents |
-| --- | --- |
-| `BeyondHeadTracker_v0.9_beta_Windows.zip` | Portable Windows app, English instructions and license |
-| `BeyondHeadTracker_v0.9_beta_JA.pdf` | Optional Japanese user guide |
-
-Choose the Windows ZIP to run the app. GitHub's automatic source archives are for developers.
+GitHub's automatic source archives are for developers.
 No Python, SteamVR, base stations or installer are required for this bridge.
 The headset's desktop display and game integration still need their own software.
 
